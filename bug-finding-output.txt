@@ -1,0 +1,24 @@
+$ python -m unittest -v  (before the fix)
+test_member_above_limit_cannot_borrow (test_loans.BorrowingLimitTests.test_member_above_limit_cannot_borrow) ... ok
+test_member_at_limit_cannot_borrow (test_loans.BorrowingLimitTests.test_member_at_limit_cannot_borrow) ... FAIL
+test_member_below_limit_can_borrow (test_loans.BorrowingLimitTests.test_member_below_limit_can_borrow) ... ok
+test_negative_loan_count_raises_value_error (test_loans.BorrowingLimitTests.test_negative_loan_count_raises_value_error) ... ok
+test_early_return_reports_zero_days_late (test_loans.DaysLateTests.test_early_return_reports_zero_days_late) ... ok
+test_late_return_reports_whole_days_late (test_loans.DaysLateTests.test_late_return_reports_whole_days_late) ... ok
+test_on_time_return_reports_zero_days_late (test_loans.DaysLateTests.test_on_time_return_reports_zero_days_late) ... ok
+test_due_date_is_fourteen_days_after_borrowing (test_loans.DueDateTests.test_due_date_is_fourteen_days_after_borrowing) ... ok
+test_leading_the_is_ignored (test_loans.ShelfCodeTests.test_leading_the_is_ignored) ... ok
+
+======================================================================
+FAIL: test_member_at_limit_cannot_borrow (test_loans.BorrowingLimitTests.test_member_at_limit_cannot_borrow)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/mnt/data/task-pyd-04-submission/test_loans.py", line 26, in test_member_at_limit_cannot_borrow
+    self.assertFalse(loans.can_borrow(3))
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+AssertionError: True is not false
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.001s
+
+FAILED (failures=1)
